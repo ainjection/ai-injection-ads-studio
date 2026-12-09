@@ -58,6 +58,12 @@ Copy-Item -Recurse -Force .\ai-injection-ads-studio\skills\* "$HOME\.claude\skil
 
 Then ask for what you want, for example "make a cinematic product ad from this photo", "UGC ad with this product", "floor plan to 3D" or "floorplan walkthrough video".
 
+## Tools used
+
+Several skills here generate images and video through Higgsfield. [Get Higgsfield here](https://higgsfield.ai?fpr=robert-284fc7). New accounts through this link can get a discount.
+
+Affiliate disclosure: this is an affiliate link. We may earn a commission if you sign up, at no extra cost to you.
+
 ## Requirements
 
 Tools:
